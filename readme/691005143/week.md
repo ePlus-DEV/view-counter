@@ -21,13 +21,24 @@
 	</tr>
 	<tr>
 		<td>
+			<code>2026/11/29</code>
+		</td>
+		<td>
+			<code>0</code>
+		</td>
+		<td>
+			<code>0</code>
+		</td>
+	</tr>
+	<tr>
+		<td>
 			<code>2026/11/28</code>
 		</td>
 		<td>
-			<code>0</code>
+			<code>160</code>
 		</td>
 		<td>
-			<code>0</code>
+			<code>193</code>
 		</td>
 	</tr>
 	<tr>
@@ -96,21 +107,10 @@
 			<code>264</code>
 		</td>
 	</tr>
-	<tr>
-		<td>
-			<code>2026/11/21</code>
-		</td>
-		<td>
-			<code>241</code>
-		</td>
-		<td>
-			<code>268</code>
-		</td>
-	</tr>
 </table>
 
 </details>
-<small><i>Last updated on 2026/11/28 7:22 AM UTC</i></small>
+<small><i>Last updated on 2026/11/29 6:55 AM UTC</i></small>
 
 ## ✂️Copy and 📋 Paste
 ### SVG Badge
